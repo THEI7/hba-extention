@@ -1,0 +1,10 @@
+common:
+  lidar_pose_topic: "/aft_mapped_to_init"
+  map_local_cloud_topic: "/cloud_registered"
+config:
+  output_dir: "/navigation/src/hba/map"
+  save_interval: 0.1
+  max_points_per_frame: 10000
+  enable_filtering: true
+  pcd_name_fill_num: 0
+  enable_transform_cloud_to_lidar_frame_: true

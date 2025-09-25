@@ -1,0 +1,10 @@
+<launch>
+
+    <include file="$(find livox_ros_driver2)/launch_ROS1/msg_MID360.launch"/>
+
+    <include file="$(find fast_livo)/launch/mapping_avia.launch"/>
+
+    <node pkg="hba" type="collector" name="collector" output="screen">
+        <rosparam file="$(find hba)/config/collect_default.yaml" />
+    </node>
+</launch>
